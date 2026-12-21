@@ -10,9 +10,13 @@ redirect_from:
 
 Hi I am Tom! You can also call me Chun Hong! I am a PhD student at the School of Journalism and Mass Communication, University of Wisconsin–Madison.
 
-My research interests
+Research Interests
 ======
 My research interests include journalism and political communication. My research projects have often been comparative and have used both qualitative and quantitative methods.
 
-My work has been presented at international conferences, including ICA, AEJMC and IAMCR, and has won the Top Paper Award and Top Poster Award from the International Communication Association. Additionally, my research has been published in peer-reviewed journals such as Information, Communication & Society, Journalism Studies, Journalism, Journalism Practice, International Journal of Public Opinion Research etc.
-
+Current Research Interests
+======
+- Newsfluencers
+- Exiled Media
+- Alternative News Formats and News Avoider Re-engagement
+- Slurs and Incivility
