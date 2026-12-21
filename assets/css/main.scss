@@ -85,3 +85,22 @@ h1, h2, h3 {
 .page__footer a {
   color: #FFFFFF;
 }
+
+/* Mobile navigation */
+.greedy-nav button {
+  background-color: #005B58;
+}
+
+.greedy-nav .navicon,
+.greedy-nav .navicon:before,
+.greedy-nav .navicon:after {
+  background-color: #FFFFFF;
+}
+
+.greedy-nav .hidden-links {
+  background-color: #005B58;
+}
+
+.greedy-nav .hidden-links a {
+  color: #FFFFFF;
+}
