@@ -39,3 +39,49 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+/* Premium academic design */
+
+.masthead {
+  background-color: #005B58;
+  border-bottom: none;
+}
+
+.greedy-nav {
+  background-color: #005B58;
+}
+
+.greedy-nav a,
+.greedy-nav a:visited {
+  color: #FFFFFF;
+}
+
+.greedy-nav a:hover {
+  color: #D5E6E2;
+}
+
+.greedy-nav .visible-links a:before {
+  background-color: #FFFFFF;
+}
+
+h1, h2, h3 {
+  color: #005B58;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.page__content p {
+  line-height: 1.75;
+}
+
+.page__content h2 {
+  margin-top: 1.8em;
+}
+
+.page__footer {
+  background-color: #005B58;
+  color: #FFFFFF;
+}
+
+.page__footer a {
+  color: #FFFFFF;
+}
