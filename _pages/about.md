@@ -14,8 +14,7 @@ Research Interests
 ======
 My research interests include journalism and political communication. My research projects have often been comparative and have used both qualitative and quantitative methods.
 
-Current Research Interests
-======
+My current research focuses on:
 - Newsfluencers
 - Exiled Media
 - Alternative News Formats and News Avoider Re-engagement
