@@ -15,33 +15,48 @@ author_profile: true
   Email: <a href="mailto:ctse4@wisc.edu">ctse4@wisc.edu</a>
 </p>
 
-Education
-======
-* PhD Mass Communications, University of Wisconsin–Madison, United States, 2024-current
+## Education
 
-* MPhil Communication, The Chinese University of Hong Kong, Hong Kong, 2022-2024
-  * Thesis: The Power of Conversational Style: Examining the Influence of Topic, Writing Style, and Sourcing on Credibility in Citizen Journalism (Supervisor: Prof. Fang Kecheng)
-    
-* MSc New Media, The Chinese University of Hong Kong, Hong Kong, 2021-2022
+**University of Wisconsin–Madison**
 
-* BA Media and Communication, City University of Hong Kong, Hong Kong, 2017-2021
-  * Minor in Japanese Studies	 
+- PhD in Mass Communications, 2024–Present
 
-Selected Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Awards
-======
-* 2025 UW-Madison SJMC Teaching Excellence Award
-* 2022/23 Fall Semester CUHK School of Journalism and Communication Best Teaching Assistant Award
-* 2022 ICA Journalism Studies Top Student Paper Award
-* 2023 ICA 2nd place Top Poster Award
- 
-Teaching Experience
-======
+**The Chinese University of Hong Kong**
+
+- MPhil in Communication, 2022–2024
+  - Thesis: *The Power of Conversational Style: Examining the Influence of Topic, Writing Style, and Sourcing on Credibility in Citizen Journalism*
+  - Supervisor: Prof. Fang Kecheng
+- MSc in New Media, 2021–2022
+
+**City University of Hong Kong**
+
+- BA in Media and Communication, 2017–2021
+  - Minor in Japanese Studies
+
+## Selected Publications
+
+<ul>
+  {% for post in site.publications reversed %}
+    <li style="margin-bottom: 1em;">
+      {% if post.citation and post.citation != '' %}
+        {{ post.citation | markdownify }}
+      {% else %}
+        <a href="{{ post.url | relative_url }}">
+          {{ post.title }}
+        </a>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>
+
+## Honors and Awards
+
+- **2025** · Teaching Excellence Award, School of Journalism and Mass Communication, University of Wisconsin–Madison
+- **2023** · Top Poster Award (Second Place), International Communication Association
+- **2022/23 Fall Semester** · Best Teaching Assistant Award, School of Journalism and Communication, The Chinese University of Hong Kong
+- **2022** · Top Student Paper Award, Journalism Studies Division, International Communication Association
+
+## Teaching Experience
 
 **University of Wisconsin–Madison**
 
