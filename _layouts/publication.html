@@ -1,0 +1,63 @@
+---
+layout: default
+---
+
+{% include base_path %}
+
+<div id="main" role="main">
+
+  {% include sidebar.html %}
+
+  <article class="page publication-detail">
+    <div class="page__inner-wrap">
+
+      <header>
+        <h1 class="page__title">{{ page.title | escape }}</h1>
+
+        <p class="publication-meta">
+          <i>{{ page.venue }}</i>
+          {% if page.date %} · {{ page.date | date: "%Y" }}{% endif %}
+        </p>
+      </header>
+
+      {% assign article_url = page.paperurl %}
+
+      {% if page.citation contains 'https://doi.org/' %}
+        {% assign doi = page.citation | split: 'https://doi.org/' | last | strip | split: ' ' | first %}
+        {% assign article_url = doi | prepend: 'https://doi.org/' %}
+      {% endif %}
+
+      {% if article_url and article_url != '' %}
+        <a class="publication-button"
+           href="{{ article_url }}"
+           target="_blank"
+           rel="noopener">
+          Read article
+        </a>
+      {% endif %}
+
+      <section class="page__content">
+
+        <h2>Abstract</h2>
+
+        {{ content }}
+
+        {% if page.citation %}
+        <div class="citation-box">
+          <h3>Recommended citation</h3>
+          {{ page.citation | markdownify }}
+        </div>
+        {% endif %}
+
+        <p class="back-publications">
+          <a href="{{ '/publications/' | relative_url }}">
+            ← Back to Publications
+          </a>
+        </p>
+
+      </section>
+
+    </div>
+  </article>
+
+</div>
