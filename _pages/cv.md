@@ -8,12 +8,10 @@ author_profile: true
 {% include base_path %}
 
 <p style="font-size: 0.9em;">
-  <a href="https://docs.google.com/document/d/12Ak77_8xl862GDTAaIhhNlRP5BJvtYIW8HAWIRU3DnI/edit?usp=drivesdk"target="_blank" rel="noopener">
-    Download CV
-  </a>
-  <br>
-  Email: <a href="mailto:ctse4@wisc.edu">ctse4@wisc.edu</a>
-</p>
+  [View CV (Google Drive)](https://docs.google.com/document/d/12Ak77_8xl862GDTAaIhhNlRP5BJvtYIW8HAWIRU3DnI/edit?usp=drivesdk)
+
+Email: [ctse4@wisc.edu](mailto:ctse4@wisc.edu)
+  </p>
 
 Education
 ======
