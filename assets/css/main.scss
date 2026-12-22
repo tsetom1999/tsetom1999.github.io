@@ -137,3 +137,47 @@ h1, h2, h3 {
 .publication-entry:last-child {
   border-bottom: none;
 }
+
+/* Teaching */
+
+.teaching-card {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE3DF;
+  border-radius: 4px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.teaching-card h2 {
+  color: #005B58;
+  font-size: 1.2em;
+  margin: 0 0 6px;
+  border-bottom: none;
+}
+
+.teaching-role {
+  color: #595F5D;
+  font-size: 0.85em;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #E1E5E2;
+}
+
+.teaching-course {
+  margin-bottom: 16px;
+}
+
+.teaching-course:last-child {
+  margin-bottom: 0;
+}
+
+.teaching-course strong {
+  color: #263F40;
+  font-weight: 600;
+  display: block;
+}
+
+.teaching-date {
+  color: #595F5D;
+  font-size: 0.85em;
+}
