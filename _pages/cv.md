@@ -14,18 +14,14 @@ redirect_from:
 Education
 ======
 * PhD Mass Communications, University of Wisconsin–Madison, United States, 2024-current
-  * CGPA: 4.0/4.0
 
 * Mphil Communication, The Chinese University of Hong Kong, Hong Kong, 2022-2024
-  * CGPA: 3.87/4.0
   * Thesis: The Power of Conversational Style: Examining the Influence of Topic, Writing Style, and Sourcing on Credibility in Citizen Journalism (Supervisor: Prof. Fang Kecheng)
     
 * MSc New Media, The Chinese University of Hong Kong, Hong Kong, 2021-2022
-  * CGPA: 3.78/4.0
 
 * BA Media and Communication, City University of Hong Kong, Hong Kong, 2017-2021
   * Minor in Japanese Studies	 
-  * CGPA: 3.69/4.3
 
 Selected Publications
 ======
