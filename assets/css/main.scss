@@ -114,3 +114,26 @@ h1, h2, h3 {
   font-weight: 500;
   letter-spacing: -0.025em;
 }
+
+
+/* Publication list */
+
+.publication-entry {
+  padding: 1.5em 0;
+  border-bottom: 1px solid #E1E5E2;
+}
+
+.publication-entry h2 {
+  margin: 0 0 0.6em;
+  font-weight: 500;
+}
+
+.publication-entry p {
+  margin: 0.3em 0;
+  line-height: 1.5;
+  font-size: 0.9em;
+}
+
+.publication-entry:last-child {
+  border-bottom: none;
+}
