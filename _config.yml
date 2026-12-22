@@ -204,7 +204,7 @@ defaults:
       path: ""
       type: publications
     values:
-      layout: single
+      layout: publication
       author_profile: true
 
 # Sass/SCSS
