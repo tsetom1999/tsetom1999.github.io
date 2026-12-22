@@ -40,15 +40,34 @@ Awards
 * 2022 ICA Journalism Studies Top Student Paper Award
 * 2023 ICA 2nd place Top Poster Award
  
-Teaching
+Teaching Experience
 ======
-* University of Wisconsin–Madison (Teaching Assistant & Tutor)
-  * JOURN201 Introduction to Mass Communication (2026 Fall; 2027 Spring)
-  * JOURN202 Mass Communication Practices (2024 Fall; 2025 Spring; 2025 Fall; 2026 Spring)
-* The Chinese University of Hong Kong (Teaching Assistant & Tutor)
-  * COMM2160 Communication Research Methods (2022-23 Spring; 2023-24 Spring)
-  * COMM3193/ UGEC3635, Film, Television and Hong Kong Culture (2022-23 Fall; 2023-24 Fall)
-* The Hong Kong Academy for Gifted Education (Instructor)
-  * HUMS2840 Communication Course (Level II): Talk Like a TEDx Speaker
-  * E2JOU001C Journalism Course (Level II): Introduction to Citizen Journalism
- 
+
+**University of Wisconsin–Madison**
+
+*Teaching Assistant & Tutor*
+
+- JOURN 201: Introduction to Mass Communication
+  (Fall 2026; Spring 2027)
+- JOURN 202: Mass Communication Practices
+  (Fall 2024; Spring 2025; Fall 2025; Spring 2026)
+
+---
+
+**The Chinese University of Hong Kong**
+
+*Teaching Assistant & Tutor*
+
+- COMM 2160: Communication Research Methods
+  (Spring 2023; Spring 2024)
+- COMM 3193 / UGEC 3635: Film, Television and Hong Kong Culture
+  (Fall 2022; Fall 2023)
+
+---
+
+**The Hong Kong Academy for Gifted Education**
+
+*Instructor*
+
+- HUMS 2840: Communication Course (Level II): Talk Like a TEDx Speaker
+- E2JOU001C: Journalism Course (Level II): Introduction to Citizen Journalism
