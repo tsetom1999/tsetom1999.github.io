@@ -1,15 +1,19 @@
 ---
 layout: archive
-title: "Contact"
+title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
-redirect_from:
-  - /resume
 ---
 
 {% include base_path %}
 
-* Email: ctse4 AT wisc.edu
+<p style="font-size: 0.9em;">
+  <a href="https://docs.google.com/document/d/12Ak77_8xl862GDTAaIhhNlRP5BJvtYIW8HAWIRU3DnI/edit?usp=drivesdk"target="_blank" rel="noopener">
+    Download CV
+  </a>
+  <br>
+  Email: <a href="mailto:ctse4@wisc.edu">ctse4@wisc.edu</a>
+</p>
 
 Education
 ======
