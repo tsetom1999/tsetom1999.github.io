@@ -35,19 +35,21 @@ author_profile: true
 
 ## Selected Publications
 
-<ul>
-  {% for post in site.publications reversed %}
-    <li style="margin-bottom: 1em;">
-      {% if post.citation and post.citation != '' %}
-        {{ post.citation | markdownify }}
-      {% else %}
-        <a href="{{ post.url | relative_url }}">
-          {{ post.title }}
-        </a>
-      {% endif %}
-    </li>
-  {% endfor %}
-</ul>
+{% for post in site.publications reversed %}
+<div style="padding-left: 1.5em; text-indent: -1.5em; margin-bottom: 1.2em; overflow-wrap: anywhere;">
+  {% if post.citation and post.citation != '' %}
+    {{ post.citation | replace: 'Tse, C. H.', '<strong>Tse, C. H.</strong>' | markdownify }}
+  {% else %}
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+  {% endif %}
+</div>
+{% endfor %}
+
+<p>
+  <a href="{{ '/publications/' | relative_url }}">
+    View publication details
+  </a>
+</p>
 
 ## Honors and Awards
 
