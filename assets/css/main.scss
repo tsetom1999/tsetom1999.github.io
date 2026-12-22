@@ -181,3 +181,65 @@ h1, h2, h3 {
   color: #595F5D;
   font-size: 0.85em;
 }
+
+/* Individual publication pages */
+
+.publication-detail .page__title {
+  line-height: 1.25;
+  margin-bottom: 0.6em;
+}
+
+.publication-meta {
+  color: #595F5D;
+  font-size: 0.95em;
+  margin-bottom: 1.2em;
+}
+
+.publication-button,
+.publication-button:visited {
+  display: inline-block;
+  background-color: #005B58;
+  color: #FFFFFF;
+  padding: 10px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.85em;
+  margin-bottom: 1em;
+}
+
+.publication-button:hover {
+  background-color: #003E3C;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.publication-button:focus-visible {
+  outline: 2px solid #005B58;
+  outline-offset: 3px;
+}
+
+.citation-box {
+  background-color: #F5F6F3;
+  border: 1px solid #DCE3DF;
+  border-radius: 4px;
+  padding: 20px;
+  margin-top: 32px;
+  margin-bottom: 24px;
+  overflow-wrap: anywhere;
+}
+
+.citation-box h3 {
+  color: #005B58;
+  margin-top: 0;
+  font-size: 1em;
+}
+
+.citation-box p {
+  font-size: 0.85em;
+  margin-bottom: 0;
+}
+
+.back-publications {
+  margin-top: 2em;
+  font-size: 0.85em;
+}
