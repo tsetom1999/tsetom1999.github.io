@@ -8,16 +8,18 @@ author_profile: true
 {% include base_path %}
 
 <p style="font-size: 0.9em;">
-  [View CV (Google Drive)](https://docs.google.com/document/d/12Ak77_8xl862GDTAaIhhNlRP5BJvtYIW8HAWIRU3DnI/edit?usp=drivesdk)
-
-Email: [ctse4@wisc.edu](mailto:ctse4@wisc.edu)
-  </p>
+  <a href="https://docs.google.com/document/d/12Ak77_8xl862GDTAaIhhNlRP5BJvtYIW8HAWIRU3DnI/edit?usp=drivesdk" target="_blank" rel="noopener">
+    View CV (Google Drive)
+  </a>
+  <br>
+  Email: <a href="mailto:ctse4@wisc.edu">ctse4@wisc.edu</a>
+</p>
 
 Education
 ======
 * PhD Mass Communications, University of Wisconsin–Madison, United States, 2024-current
 
-* Mphil Communication, The Chinese University of Hong Kong, Hong Kong, 2022-2024
+* MPhil Communication, The Chinese University of Hong Kong, Hong Kong, 2022-2024
   * Thesis: The Power of Conversational Style: Examining the Influence of Topic, Writing Style, and Sourcing on Credibility in Citizen Journalism (Supervisor: Prof. Fang Kecheng)
     
 * MSc New Media, The Chinese University of Hong Kong, Hong Kong, 2021-2022
