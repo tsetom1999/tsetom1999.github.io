@@ -37,32 +37,6 @@ This page presents a summary of my teaching evaluations at the University of Wis
 
 <p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 201, Fall 2026</p>
 
-“He gives good, constructive feedback and really challenges his students in a way that gets them to genuinely improve their writing.”
-
-<p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Fall 2025</p>
-
-“He makes content more entertaining and applicable through his teaching style.”
-
-<p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Fall 2024</p>
-
-### Grading and Feedback
-
-“The best criticism and feedback I have gotten in my whole college experience, he really shapes my improvement”
-
-<p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Fall 2025</p>
-
-“He gives harsh feedback in an effective way where you aren't offended and can apply. Tom also took the opportunity to have fun and get to know his students.”
-
-<p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Spring 2026</p>
-
-“I think he is a very to the point and fair grader. I like his feedback and how it is straight forward as well as his willingness to help you improve. He is very engaging and connected with his students well.”
-
-<p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Spring 2025</p>
-
-“Tom gives very thorough and specific feedback in a timely manner. He is willing to answer questions and make his expectations clear. He is very responsive via email and willing to set up meeting times.”
-
-<p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Spring 2026</p>
-
 ### Inclusive and Student-Centered Teaching
 
 “I think he was very honest and fair and made you feel like an equal when speaking to you. He clearly respected us while also editing our work and helping us grow.”
@@ -89,9 +63,35 @@ This page presents a summary of my teaching evaluations at the University of Wis
 
 <p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 201, Fall 2026</p>
 
+“He makes content more entertaining and applicable through his teaching style.”
+
+<p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Fall 2024</p>
+
 “Tom is an excellent TA who is very organized and gave constructive comments on all my assignments. He made it a point to get to know his lab and created a welcoming and fun environment for us to practice our skills and ask questions. Any future 202 students would be very lucky to get Tom as a TA.”
 
 <p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Spring 2025</p>
+
+### Grading and Feedback
+
+“The best criticism and feedback I have gotten in my whole college experience, he really shapes my improvement”
+
+<p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Fall 2025</p>
+
+“He gives harsh feedback in an effective way where you aren't offended and can apply. Tom also took the opportunity to have fun and get to know his students.”
+
+<p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Spring 2026</p>
+
+“I think he is a very to the point and fair grader. I like his feedback and how it is straight forward as well as his willingness to help you improve. He is very engaging and connected with his students well.”
+
+<p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Spring 2025</p>
+
+“Tom gives very thorough and specific feedback in a timely manner. He is willing to answer questions and make his expectations clear. He is very responsive via email and willing to set up meeting times.”
+
+<p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Spring 2026</p>
+
+“He gives good, constructive feedback and really challenges his students in a way that gets them to genuinely improve their writing.”
+
+<p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Fall 2025</p>
 
 ---
 <p style="font-size: 0.8em; color: #666;">
