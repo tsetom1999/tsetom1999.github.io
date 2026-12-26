@@ -84,18 +84,42 @@ This page presents a summary of my teaching evaluations at the University of Wis
 
 ### University of Wisconsin–Madison
 
-| Course | Teaching Period | Mean Evaluation (/5) |
-|:---|:---|:---:|
-| JOURN 201: Introduction to Mass Communication | Fall 2026 | 4.47 |
-| JOURN 202: Mass Communication Practices | Fall 2024 – Spring 2026 | 4.59 |
+**JOURN 201: Introduction to Mass Communication**
+
+| Semester | Mean Evaluation (/5) |
+|:---|---:|
+| Fall 2026 | 4.47 |
+| **Overall** | **4.47** |
+
+**JOURN 202: Mass Communication Practices**
+
+| Semester | Mean Evaluation (/5) |
+|:---|---:|
+| Spring 2026 | 4.21 |
+| Fall 2025 | 4.66 |
+| Spring 2025 | 4.75 |
+| Fall 2024 | 4.70 |
+| **Overall** | **4.59** |
 
 ### The Chinese University of Hong Kong
 
-| Course | Teaching Period | Mean Evaluation (/6) |
-|:---|:---|:---:|
-| COMM 2160: Communication Research Methods | 2023–2024 | 5.17 |
-| COMM 3191 / UGEC 3635: Film, Television and Hong Kong Culture | 2022–2023 | 5.41 |
+**COMM 2160: Communication Research Methods**
 
+| Semester | Overall Tutor Satisfaction (/6) |
+|:---|---:|
+| Spring 2024 | 5.10 |
+| Spring 2023 | 5.36 |
+| **Overall** | **5.17** |
+
+**COMM 3191 / UGEC 3635: Film, Television and Hong Kong Culture**
+
+| Semester | Course Code | Overall Tutor Satisfaction (/6) |
+|:---|:---|---:|
+| Fall 2023 | COMM 3191 | 5.22 |
+| Fall 2023 | UGEC 3635 | 5.00 |
+| Fall 2022 | COMM 3191 | 5.64 |
+| Fall 2022 | UGEC 3635 | 5.50 |
+| **Overall** | | **5.41** |
 ---
 
 <p style="font-size: 0.8em; color: #666;">
