@@ -25,10 +25,6 @@ This page presents a summary of my teaching evaluations at the University of Wis
 | COMM 2160: Communication Research Methods | 2023–2024 | 5.17 |
 | COMM 3191 / UGEC 3635: Film, Television and Hong Kong Culture | 2022–2023 | 5.41 |
 
-<p style="font-size: 0.8em; color: #666;">
-Scores are weighted by the number of respondents and reported using each institution's original rating scale. UW–Madison scores represent mean teaching performance, while CUHK scores represent overall tutor satisfaction.
-</p>
-
 ## Selected Student Feedback
 
 ### Student Learning and Intellectual Growth
