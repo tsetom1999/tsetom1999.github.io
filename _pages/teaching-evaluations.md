@@ -9,22 +9,6 @@ author_profile: true
 
 This page presents a summary of my teaching evaluations at the University of Wisconsin–Madison and the Chinese University of Hong Kong since 2022, along with some selected student feedback.
 
-## Quantitative Evaluations
-
-### University of Wisconsin–Madison
-
-| Course | Teaching Period | Mean Evaluation (/5) |
-|:---|:---|:---:|
-| JOURN 201: Introduction to Mass Communication | Fall 2026 | 4.47 |
-| JOURN 202: Mass Communication Practices | Fall 2024 – Spring 2026 | 4.59 |
-
-### The Chinese University of Hong Kong
-
-| Course | Teaching Period | Mean Evaluation (/6) |
-|:---|:---|:---:|
-| COMM 2160: Communication Research Methods | 2023–2024 | 5.17 |
-| COMM 3191 / UGEC 3635: Film, Television and Hong Kong Culture | 2022–2023 | 5.41 |
-
 ## Selected Student Feedback
 
 ### Student Learning and Intellectual Growth
@@ -92,6 +76,25 @@ This page presents a summary of my teaching evaluations at the University of Wis
 “He gives good, constructive feedback and really challenges his students in a way that gets them to genuinely improve their writing.”
 
 <p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Fall 2025</p>
+
+---
+<p style="font-size: 0.8em; color: #666;">
+## Quantitative Evaluations
+
+### University of Wisconsin–Madison
+
+| Course | Teaching Period | Mean Evaluation (/5) |
+|:---|:---|:---:|
+| JOURN 201: Introduction to Mass Communication | Fall 2026 | 4.47 |
+| JOURN 202: Mass Communication Practices | Fall 2024 – Spring 2026 | 4.59 |
+
+### The Chinese University of Hong Kong
+
+| Course | Teaching Period | Mean Evaluation (/6) |
+|:---|:---|:---:|
+| COMM 2160: Communication Research Methods | 2023–2024 | 5.17 |
+| COMM 3191 / UGEC 3635: Film, Television and Hong Kong Culture | 2022–2023 | 5.41 |
+</p>
 
 ---
 <p style="font-size: 0.8em; color: #666;">
