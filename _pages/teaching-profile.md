@@ -52,3 +52,8 @@ redirect_from:
     <strong>HUMS2840 · Talk Like a TEDx Speaker</strong>
   </div>
 </div>
+
+
+## Teaching Evaluations
+
+A summary of my quantitative teaching evaluations and selected student feedback is available [here](/teaching-evaluations/).
