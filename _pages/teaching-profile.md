@@ -35,7 +35,7 @@ redirect_from:
   </div>
 
   <div class="teaching-course">
-    <strong>COMM 3193 / UGEC 3635 · Film, Television and Hong Kong Culture</strong>
+    <strong>COMM 3191 / UGEC 3635 · Film, Television and Hong Kong Culture</strong>
     <div class="teaching-date">Fall 2022; Fall 2023</div>
   </div>
 </div>
