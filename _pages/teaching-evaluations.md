@@ -77,7 +77,9 @@ This page presents a summary of my teaching evaluations at the University of Wis
 
 <p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Fall 2025</p>
 
+
 ---
+
 ## Quantitative Evaluations
 
 ### University of Wisconsin–Madison
@@ -93,9 +95,9 @@ This page presents a summary of my teaching evaluations at the University of Wis
 |:---|:---|:---:|
 | COMM 2160: Communication Research Methods | 2023–2024 | 5.17 |
 | COMM 3191 / UGEC 3635: Film, Television and Hong Kong Culture | 2022–2023 | 5.41 |
-</p>
 
 ---
+
 <p style="font-size: 0.8em; color: #666;">
 Last updated: December 2026
 </p>
