@@ -79,6 +79,7 @@ This page presents a summary of my teaching evaluations at the University of Wis
 
 
 
+
 ---
 
 ## Quantitative Evaluations
@@ -87,43 +88,43 @@ This page presents a summary of my teaching evaluations at the University of Wis
 
 **JOURN 201: Introduction to Mass Communication**
 
-| Semester | Mean Evaluation (/5) |
-|:---|---:|
-| Fall 2026 | 4.47 |
-| **Overall** | **4.47** |
+| Semester | Responses | Response Rate | Mean Evaluation (/5) |
+|:---|---:|---:|---:|
+| Fall 2026 | 29/30 | 96.7% | 4.47 |
+| **Overall** | **29/30** | **96.7%** | **4.47** |
 
 **JOURN 202: Mass Communication Practices**
 
-| Semester | Mean Evaluation (/5) |
-|:---|---:|
-| Spring 2026 | 4.21 |
-| Fall 2025 | 4.66 |
-| Spring 2025 | 4.75 |
-| Fall 2024 | 4.70 |
-| **Overall** | **4.59** |
+| Semester | Responses | Response Rate | Mean Evaluation (/5) |
+|:---|---:|---:|---:|
+| Spring 2026 | 13/15 | 86.7% | 4.21 |
+| Fall 2025 | 13/14 | 92.9% | 4.66 |
+| Spring 2025 | 15/15 | 100.0% | 4.75 |
+| Fall 2024 | 13/15 | 86.7% | 4.70 |
+| **Overall** | **54/59** | **91.5%** | **4.59** |
 
 ### The Chinese University of Hong Kong
 
 **COMM 2160: Communication Research Methods**
 
-| Semester | Overall Tutor Satisfaction (/6) |
-|:---|---:|
-| Spring 2024 | 5.10 |
-| Spring 2023 | 5.36 |
-| **Overall** | **5.17** |
+| Semester | Responses | Response Rate | Overall Tutor Satisfaction (/6) |
+|:---|---:|---:|---:|
+| Spring 2024 | 37/118 | 31.4% | 5.10 |
+| Spring 2023 | 14/32 | 43.8% | 5.36 |
+| **Overall** | **51/150** | **34.0%** | **5.17** |
 
 **COMM 3191 / UGEC 3635: Film, Television and Hong Kong Culture**
 
-| Semester | Course Code | Overall Tutor Satisfaction (/6) |
-|:---|:---|---:|
-| Fall 2023 | COMM 3191 | 5.22 |
-| Fall 2023 | UGEC 3635 | 5.00 |
-| Fall 2022 | COMM 3191 | 5.64 |
-| Fall 2022 | UGEC 3635 | 5.50 |
-| **Overall** | | **5.41** |
+| Semester | Course Code | Responses | Response Rate | Overall Tutor Satisfaction (/6) |
+|:---|:---|---:|---:|---:|
+| Fall 2023 | COMM 3191 | 9/29 | 31.0% | 5.22 |
+| Fall 2023 | UGEC 3635 | 3/12 | 25.0% | 5.00 |
+| Fall 2022 | COMM 3191 | 11/17 | 64.7% | 5.64 |
+| Fall 2022 | UGEC 3635 | 4/14 | 28.6% | 5.50 |
+| **Overall** | | **27/72** | **37.5%** | **5.41** |
 
 <p style="font-size: 0.8em; color: #666;">
-Please note that overall scores are weighted by the number of respondents.
+Overall evaluation scores are weighted by the number of respondents. Response rates are calculated based on the total number of respondents and enrolled students.
 </p>
 
 ---
@@ -131,4 +132,5 @@ Please note that overall scores are weighted by the number of respondents.
 <p style="font-size: 0.8em; color: #666;">
 Last updated: December 2026
 </p>
+
 
