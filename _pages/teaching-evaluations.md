@@ -78,6 +78,7 @@ This page presents a summary of my teaching evaluations at the University of Wis
 <p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Fall 2025</p>
 
 
+
 ---
 
 ## Quantitative Evaluations
@@ -120,8 +121,14 @@ This page presents a summary of my teaching evaluations at the University of Wis
 | Fall 2022 | COMM 3191 | 5.64 |
 | Fall 2022 | UGEC 3635 | 5.50 |
 | **Overall** | | **5.41** |
+
+<p style="font-size: 0.8em; color: #666;">
+Please note that overall scores are weighted by the number of respondents.
+</p>
+
 ---
 
 <p style="font-size: 0.8em; color: #666;">
 Last updated: December 2026
 </p>
+
