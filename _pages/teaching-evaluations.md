@@ -13,9 +13,9 @@ This page presents a summary of my teaching evaluations at the University of Wis
 
 ### Student Learning and Intellectual Growth
 
-“Tom was open and very willing to communicate and work with students. By the end of the course, I felt like I had learned a great deal about the journalistic process and about what is expected of a researcher. I owe most of that to Tom.”
+“Tom was open and very willing to communicate and work with students. By the end of the course, I felt like I had learned a great deal about the journalistic process and about what is expected of a researcher. I owe most of that to Tom. He was also a great help during the IS and final project.”
 
-<p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Spring 2026 (excerpt)</p>
+<p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Spring 2026</p>
 
 “His way of teaching allows us to really understand the content for ourselves and have conversations with one another. He allows us to ask and answer questions without the class feeling like another lecture.”
 
