@@ -81,8 +81,6 @@ This page presents a summary of my teaching evaluations at the University of Wis
 
 <p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">COMM 2160, Spring 2023</p>
 
-### Teaching Professionalism
-
 “Tom cares deeply about his students and maintains and organized structure in organizing assignments and outlining due dates. He ensures we work hard and encourages us to be prepared, which are skills I will carry through beyond this course. He is knowledgable about journalism and strat comm, and provides honest and detailed feedback.”
 
 <p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Fall 2025</p>
