@@ -77,7 +77,7 @@ author_profile: true
 
 - COMM 2160: Communication Research Methods
   (Spring 2023; Spring 2024)
-- COMM 3193 / UGEC 3635: Film, Television and Hong Kong Culture
+- COMM 3191 / UGEC 3635: Film, Television and Hong Kong Culture
   (Fall 2022; Fall 2023)
 
 ---
