@@ -78,7 +78,6 @@ This page presents a summary of my teaching evaluations at the University of Wis
 <p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 202, Fall 2025</p>
 
 ---
-<p style="font-size: 0.8em; color: #666;">
 ## Quantitative Evaluations
 
 ### University of Wisconsin–Madison
