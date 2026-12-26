@@ -8,7 +8,7 @@ redirect_from:
   - "/tp.html"
 ---
 
-<p>At the University of Wisconsin–Madison, I currently teach courses in news writing. Previously at the Chinese University of Hong Kong, I taught courses on research methods and film, television, and Hong Kong culture.</p>
+<p>At the University of Wisconsin–Madison, I currently teach courses in news writing and introduction to mass communication. Previously at the Chinese University of Hong Kong, I taught courses on research methods and film, television, and Hong Kong culture.</p>
 
 <div class="teaching-card">
   <h2>University of Wisconsin–Madison</h2>
