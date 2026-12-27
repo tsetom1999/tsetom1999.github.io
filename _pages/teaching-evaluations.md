@@ -90,7 +90,8 @@ This page presents a summary of my teaching evaluations at the University of Wis
 
 | Semester | Responses | Response Rate | Mean Evaluation (/5) |
 |:---|---:|---:|---:|
-| Fall 2026 | 29/30 | 96.7% | 4.47 |
+| Fall 2026 (DIS308)| 13/13 | 100.0% | 4.70  |
+| Fall 2026 (DIS315)| 16/17 | 94.1% | 4.28 |
 | **Overall** | **29/30** | **96.7%** | **4.47** |
 
 **JOURN 202: Mass Communication Practices**
