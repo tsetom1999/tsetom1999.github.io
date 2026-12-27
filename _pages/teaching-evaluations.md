@@ -11,7 +11,7 @@ This page presents a summary of my teaching evaluations at the University of Wis
 
 ## Selected Student Feedback
 
-### Student Learning and Intellectual Growth
+### Student Learning
 
 “Tom was open and very willing to communicate and work with students. By the end of the course, I felt like I had learned a great deal about the journalistic process and about what is expected of a researcher. I owe most of that to Tom. He was also a great help during the IS and final project.”
 
@@ -21,7 +21,7 @@ This page presents a summary of my teaching evaluations at the University of Wis
 
 <p style="font-size: 0.8em; color: #666; margin-top: -0.8em; margin-bottom: 1.8em;">JOURN 201, Fall 2026</p>
 
-### Inclusive and Student-Centered Teaching
+### Classroom Environment
 
 “I think he was very honest and fair and made you feel like an equal when speaking to you. He clearly respected us while also editing our work and helping us grow.”
 
